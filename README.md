@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/Header-dark.png">
+    <img src="assets/Header.png" alt="MoM AI. Recorded meetings become summaries, decisions and action items." width="100%">
+  </picture>
+</p>
+
 # MoM AI — AI-Powered Minutes of Meeting
 
 ---
@@ -38,11 +45,24 @@ Runs anywhere Docker runs: Windows, macOS, Linux.
 
 ## Screenshots
 
-![Home Page](assets/Homepage.png)
+The meetings in these screenshots are invented sample data.
 
-![Upload](assets/Upload.png)
+![Dashboard with meeting counts and recent meetings](assets/Homepage.png)
 
-![Meeting Outcomes](assets/Meeting-Outcomes.png)
+![Upload page](assets/Upload.png)
+
+![Finished minutes with decisions and action items](assets/Meeting-Outcomes.png)
+
+---
+
+## How it works
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/Architecture-dark.png">
+    <img src="assets/Architecture.png" alt="MoM AI architecture: the web process saves an uploaded recording and queues a job, a Celery worker converts and transcribes it and has an LLM write the minutes, and the results are stored on disk for export." width="900">
+  </picture>
+</p>
 
 ---
 
@@ -231,3 +251,5 @@ docker run --rm -v "$PWD":/work -w /work node:20-alpine \
 ## License
 
 [MIT](LICENSE)
+
+There is a longer write-up of this project on [my portfolio](https://inboxpraveen.github.io/projects/project-8.html).
