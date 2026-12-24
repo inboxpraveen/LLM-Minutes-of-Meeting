@@ -65,6 +65,7 @@ body { display: flex; }
   font-size: 0.875rem; color: #111827; outline: none;
   transition: border-color 150ms, box-shadow 150ms;
 }
+.input-field.pl-9 { padding-left: 2.25rem; } /* room for the icon in the search box */
 .input-field:focus { border-color: #6366f1; box-shadow: 0 0 0 3px rgb(99 102 241 / 0.12); }
 .input-field::placeholder { color: #9ca3af; }
 select.input-field { appearance: auto; }
